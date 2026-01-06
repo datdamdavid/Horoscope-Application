@@ -1,0 +1,5 @@
+{
+  "name": "Celestial Oracle",
+  "description": "A mystical horoscope application powered by Gemini AI, providing personalized daily insights, zodiac compatibility, and planetary guidance.",
+  "requestFramePermissions": []
+}
